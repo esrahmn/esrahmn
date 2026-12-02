@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://esrahmn.github.io/monochrome-plasma/screenshots/rice.png" alt="Monochrome Plasma rice" width="100%">
+</p>
+
 <h1 align="center">esra</h1>
 <p align="center">
   <b>Linux ricer &amp; dotfiles maintainer</b><br>
@@ -9,6 +13,12 @@
   <a href="https://esrahmn.github.io/monochrome-plasma/"><img src="https://img.shields.io/badge/showcase-live-brightgreen" alt="showcase"></a>
   <img src="https://img.shields.io/badge/shell-Fish-4AAE46?logo=fishshell&logoColor=white" alt="Fish">
   <img src="https://img.shields.io/badge/platform-Arch%20%2F%20CachyOS-1793d1?logo=archlinux&logoColor=white" alt="Arch/CachyOS">
+</p>
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,bash,python,linux,git,github&theme=dark" alt="Tech stack">
 </p>
 
 ## About
@@ -25,6 +35,12 @@ Main focus: KDE Plasma 6 dotfiles, installer UX, and reproducible configs.
 - Reach me via GitHub issues/PRs
 
 </details>
+
+## Now
+
+- Working on: monochrome-plasma installer & website polish
+- Exploring: Rust UI (noxl), Wayland rendering
+- Learning: advanced Plasma theming & KWin scripting
 
 ## Stats
 
