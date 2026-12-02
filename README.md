@@ -18,7 +18,15 @@
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,bash,python,linux,git,github&theme=dark" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=rust,cpp,python,bash,linux,git,github,qt,javascript,css,html,lua&theme=dark" alt="Tech stack">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/QML-41CD52?logo=qt&logoColor=white" alt="QML">
+  <img src="https://img.shields.io/badge/Quickshell-1d99f3" alt="Quickshell">
+  <img src="https://img.shields.io/badge/GLSL-5586A4" alt="GLSL">
+  <img src="https://img.shields.io/badge/WGSL-F7DF1E?logo=webgpu&logoColor=black" alt="WGSL">
+  <img src="https://img.shields.io/badge/CMake-064F8C?logo=cmake&logoColor=white" alt="CMake">
+  <img src="https://img.shields.io/badge/SCSS-CC6699?logo=sass&logoColor=white" alt="SCSS">
 </p>
 
 ## About
