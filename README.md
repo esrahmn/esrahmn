@@ -57,7 +57,7 @@ Main focus: KDE Plasma 6 dotfiles, installer UX, and reproducible configs.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=esrahmn&theme=dark&background=0d1117&border=30363d&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=cccccc&currStreakLabel=ffffff&sideLabels=cccccc&dates=888888&hide_border=false" alt="GitHub streak">
+  <img src="https://streak-stats.demolab.com?user=esrahmn&theme=dark&background=0d1117&border=30363d&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=cccccc&currStreakLabel=ffffff&sideLabels=cccccc&dates=888888&hide_border=false" alt="GitHub streak" width="800">
 </p>
 
 ## Pinned Projects
