@@ -53,7 +53,7 @@ Main focus: KDE Plasma 6 dotfiles, installer UX, and reproducible configs.
 ## Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=esrahmn&theme=github_dark" alt="Profile details" width="800">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=esrahmn&theme=github_dark" alt="Profile details" width="700">
 </p>
 
 <p align="center">
