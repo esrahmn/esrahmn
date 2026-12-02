@@ -19,18 +19,21 @@ Main focus: KDE Plasma 6 dotfiles, installer UX, and reproducible configs.
 <details>
 <summary>More about me</summary>
 
-- 🐧 Distro: CachyOS / Arch Linux
-- 🎨 Style: monochrome, minimal, keyboard-driven
-- 🔧 Interests: dotfiles, shell UX, Plasma theming, tiling (Krohnkite)
-- 📫 Reach me via GitHub issues/PRs
+- Distro: CachyOS / Arch Linux
+- Style: monochrome, minimal, keyboard-driven
+- Interests: dotfiles, shell UX, Plasma theming, tiling (Krohnkite)
+- Reach me via GitHub issues/PRs
 
 </details>
 
 ## Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=esrahmn&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=esrahmn&layout=compact&theme=dark&hide_border=true" alt="Top languages" height="160">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=esrahmn&theme=github_dark" alt="Profile details">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=esrahmn&theme=github_dark" alt="Repos per language" height="160">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=esrahmn&theme=github_dark" alt="Most commit language" height="160">
 </p>
 
 <p align="center">
