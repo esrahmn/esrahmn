@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://esrahmn.github.io/monochrome-plasma/screenshots/rice.png" alt="Monochrome Plasma rice" width="100%">
+  <img src="./assets/banner.jpeg" alt="Banner" width="800">
 </p>
 
 <h1 align="center">esra</h1>
