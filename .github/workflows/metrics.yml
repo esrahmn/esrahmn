@@ -1,0 +1,25 @@
+name: Metrics
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: esrahmn
+          template: terminal
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Jakarta
+          filename: github-metrics.svg
+          output_action: commit
