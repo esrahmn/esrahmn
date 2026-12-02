@@ -1,8 +1,48 @@
-# esra
+<h1 align="center">esra</h1>
+<p align="center">
+  <b>Linux ricer &amp; dotfiles maintainer</b><br>
+  Arch/CachyOS · KDE Plasma 6 · Fish + Starship
+</p>
 
-Hi, I'm esra — Linux ricer & dotfiles maintainer.
+<p align="center">
+  <a href="https://github.com/esrahmn/monochrome-plasma"><img src="https://img.shields.io/badge/project-monochrome--plasma-1d99f3?logo=kde&logoColor=white" alt="monochrome-plasma"></a>
+  <a href="https://esrahmn.github.io/monochrome-plasma/"><img src="https://img.shields.io/badge/showcase-live-brightgreen" alt="showcase"></a>
+  <img src="https://img.shields.io/badge/shell-Fish-4AAE46?logo=fishshell&logoColor=white" alt="Fish">
+  <img src="https://img.shields.io/badge/platform-Arch%20%2F%20CachyOS-1793d1?logo=archlinux&logoColor=white" alt="Arch/CachyOS">
+</p>
 
-- Main project: [monochrome-plasma](https://github.com/esrahmn/monochrome-plasma)
-- Showcase: [Monochrome Plasma website](https://esrahmn.github.io/monochrome-plasma/)
+## About
 
-More styling coming soon.
+I build minimal, monochrome desktop setups and tooling for Linux.  
+Main focus: KDE Plasma 6 dotfiles, installer UX, and reproducible configs.
+
+<details>
+<summary>More about me</summary>
+
+- 🐧 Distro: CachyOS / Arch Linux
+- 🎨 Style: monochrome, minimal, keyboard-driven
+- 🔧 Interests: dotfiles, shell UX, Plasma theming, tiling (Krohnkite)
+- 📫 Reach me via GitHub issues/PRs
+
+</details>
+
+## Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=esrahmn&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats" height="160">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=esrahmn&layout=compact&theme=dark&hide_border=true" alt="Top languages" height="160">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=esrahmn&theme=dark&hide_border=true" alt="GitHub streak">
+</p>
+
+## Pinned Projects
+
+- [**monochrome-plasma**](https://github.com/esrahmn/monochrome-plasma) — Minimal monochrome KDE Plasma 6 dotfiles with one-command installer.
+- [**noxl**](https://github.com/esrahmn/noxl) — Native Linux UI framework in Rust + wgpu.
+
+## Links
+
+- Showcase: https://esrahmn.github.io/monochrome-plasma/
+- GitHub: https://github.com/esrahmn
