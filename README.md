@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/shell-Fish-4AAE46?logo=fishshell&logoColor=white" alt="Fish">
   <img src="https://img.shields.io/badge/platform-Arch%20%2F%20CachyOS-1793d1?logo=archlinux&logoColor=white" alt="Arch/CachyOS">
   <img src="https://img.shields.io/badge/KDE%20Plasma-1D99F3?logo=kde&logoColor=white" alt="KDE Plasma">
   <img src="https://img.shields.io/badge/Hyprland-58E1FF?logo=hyprland&logoColor=black" alt="Hyprland">
