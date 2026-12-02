@@ -4,16 +4,18 @@
 
 <h1 align="center">esra</h1>
 <p align="center">
-  <b>Linux ricer &amp; dotfiles maintainer</b><br>
-  Arch/CachyOS · KDE Plasma 6 · Fish + Starship
+  <b>Hobbyist developer</b><br>
+  Linux · interfaces · graphics · tools
 </p>
 
 <p align="center">
-  <a href="https://github.com/esrahmn/monochrome-plasma"><img src="https://img.shields.io/badge/project-monochrome--plasma-1d99f3?logo=kde&logoColor=white" alt="monochrome-plasma"></a>
-  <a href="https://esrahmn.github.io/monochrome-plasma/"><img src="https://img.shields.io/badge/showcase-live-brightgreen" alt="showcase"></a>
   <img src="https://img.shields.io/badge/shell-Fish-4AAE46?logo=fishshell&logoColor=white" alt="Fish">
   <img src="https://img.shields.io/badge/platform-Arch%20%2F%20CachyOS-1793d1?logo=archlinux&logoColor=white" alt="Arch/CachyOS">
 </p>
+
+## About
+
+I like tinkering with Linux and building things in my spare time. My interests move around, so I follow whatever catches my attention.
 
 ## Tech Stack
 
@@ -29,28 +31,7 @@
   <img src="https://img.shields.io/badge/SCSS-CC6699?logo=sass&logoColor=white" alt="SCSS">
 </p>
 
-## About
-
-I build minimal, monochrome desktop setups and tooling for Linux.  
-Main focus: KDE Plasma 6 dotfiles, installer UX, and reproducible configs.
-
-<details>
-<summary>More about me</summary>
-
-- Distro: CachyOS / Arch Linux
-- Style: monochrome, minimal, keyboard-driven
-- Interests: dotfiles, shell UX, Plasma theming, tiling (Krohnkite)
-- Reach me via GitHub issues/PRs
-
-</details>
-
-## Now
-
-- Working on: monochrome-plasma installer & website polish
-- Exploring: Rust UI (noxl), Wayland rendering
-- Learning: advanced Plasma theming & KWin scripting
-
-## Stats
+## GitHub Activity
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=esrahmn&theme=github_dark" alt="Profile details" width="700">
@@ -60,12 +41,8 @@ Main focus: KDE Plasma 6 dotfiles, installer UX, and reproducible configs.
   <img src="https://streak-stats.demolab.com?user=esrahmn&theme=dark&background=0d1117&border=30363d&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=cccccc&currStreakLabel=ffffff&sideLabels=cccccc&dates=888888&hide_border=false" alt="GitHub streak">
 </p>
 
-## Pinned Projects
+## Connect
 
-- [**monochrome-plasma**](https://github.com/esrahmn/monochrome-plasma) — Minimal monochrome KDE Plasma 6 dotfiles with one-command installer.
-- [**noxl**](https://github.com/esrahmn/noxl) — Native Linux UI framework in Rust + wgpu.
+Feel free to reach out through GitHub issues or pull requests on a relevant repository.
 
-## Links
-
-- Showcase: https://esrahmn.github.io/monochrome-plasma/
-- GitHub: https://github.com/esrahmn
+- GitHub: [@esrahmn](https://github.com/esrahmn)
