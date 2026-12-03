@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpeg" alt="Banner" width="800">
+  <img src="./assets/wall.jpeg" alt="Banner" width="800">
 </p>
 
 <h1 align="center">esra</h1>
