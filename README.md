@@ -4,7 +4,8 @@
 
 <h1 align="center">esra</h1>
 <p align="center">
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&width=600&lines=Hobbyist+developer;Linux+%C2%B7+interfaces+%C2%B7+graphics+%C2%B7+tools)
+<b>Hobbyist developer</b><br>
+Linux • interfaces • graphics • tools
 </p>
 
 <p align="center">
